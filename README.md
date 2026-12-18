@@ -1,8 +1,11 @@
-# React + Vite
+# Kidus Wegayehu — portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live at https://kidus-wegayehu.vercel.app
 
-Currently, two official plugins are available:
+A single static page (`index.html`) drawn as a blueprint engineering sheet, with a Blueprint / Print theme switch. No framework and no dependencies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Edit `index.html`, then open it in a browser to preview.
+- `Kidus_Cv.pdf` is the file behind the "Download CV" buttons.
+- Vercel runs `node build.mjs`, which copies the site files into `dist/` (see `vercel.json`).
+
+The previous React version is kept under the `react-v1` tag.
