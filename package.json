@@ -1,0 +1,5 @@
+{
+  "name": "kidus-wegayehu",
+  "private": true,
+  "engines": { "node": "26.x" }
+}
